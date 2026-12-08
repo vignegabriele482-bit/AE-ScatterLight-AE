@@ -1,0 +1,113 @@
+{
+  "binary_sha256": "58297a4b8fe780c02cd5581385e86078e405bf03c1809703a95c14818452b8a7",
+  "pixel_cases": [
+    {
+      "type": 0,
+      "transparent": false,
+      "time": 0,
+      "same_pixels": true
+    },
+    {
+      "type": 0,
+      "transparent": false,
+      "time": 0.66,
+      "same_pixels": true
+    },
+    {
+      "type": 0,
+      "transparent": false,
+      "time": 1.37,
+      "same_pixels": true
+    },
+    {
+      "type": 0,
+      "transparent": true,
+      "time": 0,
+      "same_pixels": true
+    },
+    {
+      "type": 0,
+      "transparent": true,
+      "time": 0.66,
+      "same_pixels": true
+    },
+    {
+      "type": 0,
+      "transparent": true,
+      "time": 1.37,
+      "same_pixels": true
+    },
+    {
+      "type": 1,
+      "transparent": false,
+      "time": 0,
+      "same_pixels": true
+    },
+    {
+      "type": 1,
+      "transparent": false,
+      "time": 0.66,
+      "same_pixels": true
+    },
+    {
+      "type": 1,
+      "transparent": false,
+      "time": 1.37,
+      "same_pixels": true
+    },
+    {
+      "type": 1,
+      "transparent": true,
+      "time": 0,
+      "same_pixels": true
+    },
+    {
+      "type": 1,
+      "transparent": true,
+      "time": 0.66,
+      "same_pixels": true
+    },
+    {
+      "type": 1,
+      "transparent": true,
+      "time": 1.37,
+      "same_pixels": true
+    },
+    {
+      "type": 2,
+      "transparent": false,
+      "time": 0,
+      "same_pixels": true
+    },
+    {
+      "type": 2,
+      "transparent": false,
+      "time": 0.66,
+      "same_pixels": true
+    },
+    {
+      "type": 2,
+      "transparent": false,
+      "time": 1.37,
+      "same_pixels": true
+    },
+    {
+      "type": 2,
+      "transparent": true,
+      "time": 0,
+      "same_pixels": true
+    },
+    {
+      "type": 2,
+      "transparent": true,
+      "time": 0.66,
+      "same_pixels": true
+    },
+    {
+      "type": 2,
+      "transparent": true,
+      "time": 1.37,
+      "same_pixels": true
+    }
+  ]
+}

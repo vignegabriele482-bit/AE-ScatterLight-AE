@@ -1,0 +1,36 @@
+ScatterLight uses an original procedural renderer.
+
+The C ABI declarations in source/ae_abi.h were mechanically translated from
+virtualritz/after-effects, after-effects-sys/bindings_win.rs.
+The Windows PiPL serialization follows the published virtualritz/pipl format.
+Upstream: https://github.com/virtualritz/after-effects
+Authors: Adrian Eddy and Moritz Moeller and contributors.
+Upstream license selection: MIT (from MIT OR Apache-2.0 OR BSD-3-Clause OR Zlib).
+
+MIT License
+
+Copyright (c) Adrian Eddy, Moritz Moeller and contributors.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+LLVM-MinGW was used as the build toolchain; it is not shipped as part of this
+package. Windows Universal CRT components are supplied by Windows.
+No PathMirror, Sapphire or Deep Glow code or binaries are included.
+
+The binary may include statically linked LLVM runtime components (libc++, libc++abi and compiler-rt). See LLVM-LICENSE.txt for the Apache-2.0 license with LLVM exceptions and upstream notices.
